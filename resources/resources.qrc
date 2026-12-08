@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>styles.qss</file>
+        <file>hoftext.png</file>
+    </qresource>
+</RCC>
